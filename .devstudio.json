@@ -1,1 +1,4 @@
-{ "name": "TTS" }
+{
+  "name": "TTS",
+  "cloudExcluded": ["f5tts/model", "f5tts/hf-cache", "voices", "f5tts/output"]
+}
